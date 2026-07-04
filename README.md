@@ -66,5 +66,3 @@ To shut down Kali NetHunter chroot completely, just navigate to Kali Chroot Mana
 * Android 16
 * LineageOS 23.2
 * Avalon Kernel
-
-### If you need any help, you can [contact me](https://github.com/ruik3z) through my profile! Happy hunting!
